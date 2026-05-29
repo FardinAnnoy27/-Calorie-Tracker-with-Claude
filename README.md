@@ -77,7 +77,19 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 └─────────────────────────────────────────────────────────┘
 
 ```
-
+```text
+nextbite-calorie-tracker/  
+│
+├── README.md              
+│
+└── screenshots/           
+    ├── view.png
+    ├── dashboard.png
+    ├── chat.png
+    ├── response.png
+    └── output.png
+```
+    
 ### 🔄 End-to-End Data Flow
 
 1. **User Input:** The user describes a meal context inside Claude's chat interface.
