@@ -1,13 +1,12 @@
-তোমার এই চমৎকার থার্ড প্রজেক্ট—**"NextBite — AI-Powered Calorie Tracker with Claude + Notion"**-এর জন্য সম্পূর্ণ গাইডলাইন ও কন্টেন্টগুলোকে সুন্দরভাবে গুছিয়ে, প্রফেশনাল এবং স্ট্যান্ডার্ড `README.md` ফাইল হিসেবে নিচে রেডি করে দিলাম।
 
-সবগুলো টেবিলকে আরও বেশি ক্লিন এবং রিডেবল করা হয়েছে। তুমি সরাসরি পুরো টেক্সটটা কপি করে তোমার প্রোজেক্টের `README.md` ফাইলে পেস্ট করে দিতে পারবে:
 
 ```markdown
 # 🍽️ NextBite — AI-Powered Calorie Tracker with Claude + Notion
 
-An automated daily calorie tracking assistant that seamlessly bridges **Claude.ai** to a **Notion Database** using the native Notion Connector. Instead of manually logging meals into spreadsheets, users can simply describe their food in natural language — and Claude estimates, structures, and logs the data automatically.
+An automated daily calorie tracking assistant that seamlessly bridges
+**Claude.ai** to a **Notion Database** using the native Notion Connector.
+Instead of manually logging meals into spreadsheets, users can simply describe their food in natural language — and Claude estimates, structures, and logs the data automatically.
 
-Built as part of the [NextWork](https://learn.nextwork.org) Generative AI Developer series.
 
 ---
 
@@ -17,7 +16,9 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 
 ### 🚀 Core Features
 * **Conversational Meal Logging:** Dictate or type regular sentences like *"I just had a chicken salad with rice for lunch"*. Claude estimates calories, breaks down macros, identifies the meal type, and timestamps it.
+
 * **Real-Time Progress Tracking:** Query Claude instantly with queries like *"How many calories have I consumed today?"* to get a read-write aggregated status directly from your database.
+
 * **On-Demand Goal Auditing:** A custom configured Claude Skill dynamically analyzes multi-day calorie trends against target benchmarks.
 
 ---
@@ -99,15 +100,13 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 
 | Workspace Resource Asset | Secure Shared Resource Destination Link |
 | --- | --- |
-| 📝 **Calorie Tracker Setup Session** | [Claude Workspace Blueprint Conversation](https://www.google.com/search?q=https://claude.ai/share/e0ee9c2c-cb71-4bb9-bcd4-c3f05ed3913e) |
-| 🍗 **Meal Logging Execution Trace** | [Claude Active Logging Context Trace](https://www.google.com/search?q=https://claude.ai/share/e0002f61-c65b-4fca-8118-f27ddd7af06c) |
-| 📊 **Production Production View** | [Live Notion Calorie Tracker Template Link](https://www.google.com/search?q=https://www.notion.so/NextWork-Calorie-Tracker-1e78397da7f883e89b30810effb5d49a) |
+| 📝 **Calorie Tracker Setup Session** | [Claude Workspace Blueprint Conversation](https://claude.ai/share/e0ee9c2c-cb71-4bb9-bcd4-c3f05ed3913e)) |
+| 🍗 **Meal Logging Execution Trace** | [Claude Active Logging Context Trace](https://claude.ai/share/e0002f61-c65b-4fca-8118-f27ddd7af06c)) |
+| 📊 **Production Production View** | [Live Notion Calorie Tracker Template Link]((https://www.notion.so/NextWork-Calorie-Tracker-1e78397da7f883e89b30810effb5d49a#4ab8397da7f8833992e501c92c254009)) |
 
 ---
 
 ## 📸 Project Screenshots
-
-> Create a `/screenshots` folder within your local project hierarchy and drop verification files inside:
 
 | System Workflow Area | Relative Repository File Location Reference |
 | --- | --- |
