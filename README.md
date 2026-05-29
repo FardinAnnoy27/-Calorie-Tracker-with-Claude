@@ -103,7 +103,7 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 | --- | --- |
 | 📝 **Calorie Tracker Setup Session** | [Claude Workspace Blueprint Conversation](https://claude.ai/share/e0ee9c2c-cb71-4bb9-bcd4-c3f05ed3913e)) |
 | 🍗 **Meal Logging Execution Trace** | [Claude Active Logging Context Trace](https://claude.ai/share/e0002f61-c65b-4fca-8118-f27ddd7af06c)) |
-| 📊 **Production Production View** | [Live Notion Calorie Tracker Template Link]((https://www.notion.so/NextWork-Calorie-Tracker-1e78397da7f883e89b30810effb5d49a#4ab8397da7f8833992e501c92c254009)) |
+| 📊 **Production Production View** | [Live Notion Calorie Tracker Template Link]((https://www.notion.so/NextWork-Calorie-Tracker-1e78397da7f883e89b30810effb5d49a?source=copy_link)) |
 
 ---
 
