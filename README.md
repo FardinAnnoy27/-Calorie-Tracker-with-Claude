@@ -83,7 +83,7 @@ nextbite-calorie-tracker/
 ├── README.md              
 │
 └── screenshots/           
-    ├── view.png
+    ├── <img width="1176" height="369" alt="view png" src="https://github.com/user-attachments/assets/68ca51e6-d075-4c20-9030-5878120bd985" />
     ├── dashboard.png
     ├── chat.png
     ├── response.png
@@ -122,8 +122,7 @@ nextbite-calorie-tracker/
 
 | System Workflow Area | Live Visual Preview |
 | :--- | :---: |
-| **Notion Production Tracker Dashboard** | ![Notion View](screenshots/view.png) |
-<img width="1176" height="369" alt="view png" src="https://github.com/user-attachments/assets/0a722c48-5549-445b-b421-c83c463e3b87" />
+| **Notion Production Tracker Dashboard** | ![Notion View](<img width="1176" height="369" alt="view png" src="https://github.com/user-attachments/assets/a07e999e-1f8a-41ab-9b47-8270667b7498" />) |
 
 | **Claude.ai Centralized Project Portal** | ![Claude Dashboard](screenshots/dashboard.png) |
 | **Conversational Meal Parsing Interaction** | ![Claude Chat](screenshots/chat.png) |
