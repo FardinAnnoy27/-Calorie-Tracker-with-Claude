@@ -108,13 +108,13 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 
 ## 📸 Project Screenshots
 
-| System Workflow Area | Relative Repository File Location Reference |
-| --- | --- |
-| Notion Production Tracker Dashboard | `screenshots/view.png` |
-| Claude.ai Centralized Project Portal | `screenshots/dashboard.png` |
-| Conversational Meal Parsing Interaction | `screenshots/chat.png` |
-| Formatted Daily Aggregation Summary | `screenshots/response.png` |
-| Goal Checker Skill Execution | `screenshots/output.png` *(Secret Mission Asset)* |
+| System Workflow Area | Live Visual Preview |
+| :--- | :---: |
+| **Notion Production Tracker Dashboard** | ![Notion View](screenshots/view.png) |
+| **Claude.ai Centralized Project Portal** | ![Claude Dashboard](screenshots/dashboard.png) |
+| **Conversational Meal Parsing Interaction** | ![Claude Chat](screenshots/chat.png) |
+| **Formatted Daily Aggregation Summary** | ![Daily Response](screenshots/response.png) |
+| **Goal Checker Skill Execution** *(Secret Mission)* | ![Skill Output](screenshots/output.png) |
 
 ---
 
