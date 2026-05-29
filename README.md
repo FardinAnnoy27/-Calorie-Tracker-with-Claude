@@ -110,11 +110,11 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 
 | System Workflow Area | Relative Repository File Location Reference |
 | --- | --- |
-| Notion Production Tracker Dashboard | `screenshots/notion-database-view.png` |
-| Claude.ai Centralized Project Portal | `screenshots/claude-project-dashboard.png` |
-| Conversational Meal Parsing Interaction | `screenshots/meal-logging-chat.png` |
-| Formatted Daily Aggregation Summary | `screenshots/daily-summary-response.png` |
-| Goal Checker Skill Execution | `screenshots/skill-audit-output.png` *(Secret Mission Asset)* |
+| Notion Production Tracker Dashboard | `screenshots/view.png` |
+| Claude.ai Centralized Project Portal | `screenshots/dashboard.png` |
+| Conversational Meal Parsing Interaction | `screenshots/chat.png` |
+| Formatted Daily Aggregation Summary | `screenshots/response.png` |
+| Goal Checker Skill Execution | `screenshots/output.png` *(Secret Mission Asset)* |
 
 ---
 
@@ -127,20 +127,13 @@ To optimize this portfolio asset for prospective tech recruiters, consider enric
 
 ---
 
-## Credits
 
-Built as part of a [NextWork](https://learn.nextwork.org) project.
-
----
 
 ## 👤 Author
 
 **Fardin**
 
-* Built on [NextWork](https://learn.nextwork.org)
 * Project: AI-Powered Calorie Tracker with Claude + Notion (Generative AI Developer Series)
-* **GitHub:** [@your-username](https://www.google.com/search?q=https://github.com/%5BYour-Link%5D)
-* **LinkedIn:** [Your Name](https://www.google.com/search?q=https://linkedin.com/in/%5BYour-Link%5D)
 
 ```
 
