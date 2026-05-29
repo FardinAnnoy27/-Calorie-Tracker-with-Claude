@@ -109,18 +109,21 @@ Manually tracking calories and macro-nutrients is slow, tedious, and prone to en
 
 ## 📸 Project Screenshots
 
-| System Workflow Area | Live Visual Preview |
-**Notion Production Tracker Dashboard** 
+| System Workflow Area |
+Notion Production Tracker Dashboard
 (<img width="1176" height="369" alt="view png" src="https://github.com/user-attachments/assets/a07e999e-1f8a-41ab-9b47-8270667b7498" />)
-**Claude.ai Centralized Project Portal** 
+
+Claude.ai Centralized Project Portal
 (<img width="1528" height="751" alt="dashboard png" src="https://github.com/user-attachments/assets/ce4000fd-a0cf-4f64-8d4e-7826ad4676e8" />) 
-**Conversational Meal Parsing Interaction** 
+
+Conversational Meal Parsing Interaction
 (<img width="937" height="696" alt="chat png" src="https://github.com/user-attachments/assets/c2011c84-4cd3-4bfc-8912-dcdf6e70245a" />) 
-**Formatted Daily Aggregation Summary** 
+
+Formatted Daily Aggregation Summary
 (<img width="940" height="631" alt="response png" src="https://github.com/user-attachments/assets/27d71178-6e12-4813-9431-bad8a8037af4" />) 
-**Goal Checker Skill Execution** *(Secret Mission)* |
-(<img width="1441" height="232" alt="output png" src="https://github.com/user-attachments/assets/c950dddf-7914-41e6-b4ad-97bacc694952" />
-) 
+
+Goal Checker Skill Execution
+(<img width="1441" height="232" alt="output png" src="https://github.com/user-attachments/assets/c950dddf-7914-41e6-b4ad-97bacc694952" />) 
 
 ---
 
